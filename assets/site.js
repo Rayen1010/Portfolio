@@ -162,10 +162,14 @@ if (canvas) {
   });
   hero.addEventListener("pointerleave", () => { pointer.target = 0; });
   const toggle = make("button", { type: "button", className: "motion" });
-  const name = () => { toggle.textContent = paused ? "Play background motion" : "Pause background motion"; };
+  const name = () => {
+    toggle.innerHTML = `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${paused ? "M7 4l13 8-13 8z" : "M6 4h4v16H6zM14 4h4v16h-4z"}"/></svg>`;
+    toggle.title = paused ? "Play background motion" : "Pause background motion";
+    toggle.setAttribute("aria-label", toggle.title);
+  };
   toggle.addEventListener("click", () => { paused = !paused; name(); run(); });
   name();
-  hero.querySelector(".say").append(toggle);
+  hero.append(toggle);
   run();
 }
 
