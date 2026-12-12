@@ -240,14 +240,14 @@ if (agents) {
 const skills = document.querySelector(".skills");
 if (skills) {
   const used = {
-    "Heat pump platform": "Python, SHAP, Captum, RAG, ChromaDB, BM25, MLflow, Prefect, Docker, GitHub Actions",
+    "Heat pump platform": "Python, SHAP, Captum, RAG, ChromaDB, BM25, MLflow, Prefect, Docker, GitHub Actions, CI/CD",
     "date2deal": "Python, LangGraph, A2A protocol, REST APIs, Web scraping",
     "LLM/VLM evaluation": "LLM/VLM evaluation, Model benchmarking, Data annotation, Error analysis, AI alignment",
     "RL agent evaluation": "Reinforcement learning, Error analysis",
     "Smart retail": "Python, Computer vision, LangChain, SQL",
     "Taxi trips": "Python, XGBoost, MLflow, Prefect, FastAPI, Docker",
-    "Research assistant": "Python, RAG, LangChain",
-    "Gmail agent": "Python, LangGraph, Docker",
+    "Research assistant": "Python, RAG, LangChain, LangSmith",
+    "Gmail agent": "Python, LangGraph, LangSmith, Docker",
   };
   const chips = $$(".chips li", skills);
   const buttons = Object.entries(used).map(([project, names]) => {
