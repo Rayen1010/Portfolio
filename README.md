@@ -12,7 +12,7 @@ Static HTML, CSS, and a few lines of JavaScript. No build step, no dependencies,
 | `work/` | Case study |
 | `404.html` | Served by GitHub Pages for missing URLs; self-contained |
 | `assets/site.css` | All styles; colors are the variables at the top |
-| `assets/site.js` | Light and dark theme switch |
+| `assets/site.js` | Theme switch, animations, and interactive parts; the pages work without it |
 | `assets/fonts/` | Archivo, self-hosted, SIL Open Font License |
 | `tools/set_base_url.py` | Changes the site's public address |
 

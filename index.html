@@ -58,6 +58,7 @@
 </header>
 <main id="main">
 <section class="petrol hero" aria-labelledby="hero-h">
+<canvas class="signals" aria-hidden="true"></canvas>
 <div class="wrap grid">
 <div class="say">
 <h1 id="hero-h">AI Engineer building systems that people can check</h1>
@@ -68,15 +69,27 @@
 </div>
 <p class="small">Computer Science Engineer (ENSI, 2026), specialized in Data Science. Based in Tunisia, open to full-time, freelance, part-time, and remote work.</p>
 </div>
-<img class="portrait" src="assets/rayen-ben-abdallah.jpg" width="400" height="400" alt="Portrait of Rayen Ben Abdallah">
+<figure class="orbit">
+<div class="ring">
+<svg viewBox="0 0 480 480" aria-hidden="true"><circle class="track" cx="240" cy="240" r="214"/><circle class="done" cx="240" cy="240" r="214" pathLength="100"/></svg>
+<div class="face"><img src="assets/rayen-ben-abdallah.jpg" width="400" height="400" alt="Portrait of Rayen Ben Abdallah"></div>
+<ul class="stages">
+<li data-note="I build the models, the retrieval, the agents, and the application around them.">Develop</li>
+<li data-note="I measure results against a reference, then study the failures.">Evaluate</li>
+<li data-note="I ship with Docker, access control, and automated delivery.">Deploy</li>
+<li data-note="I keep models versioned and pipelines repeatable.">Maintain</li>
+</ul>
+</div>
+<figcaption aria-live="polite">Develop, evaluate, deploy, maintain.</figcaption>
+</figure>
 </div>
 </section>
 
 <section class="wrap" aria-label="Results in numbers">
 <dl class="proof">
-<div><dt>R² 0.97</dt><dd>Heat pump efficiency (COP) model, with a mean error (MAPE) of 3.3%</dd></div>
-<div><dt>4 models</dt><dd>In one platform: efficiency, leaks, compressor health, and energy cost</dd></div>
-<div><dt>3 kinds</dt><dd>Of AI systems evaluated for clients: LLMs, vision-language models, and RL agents</dd></div>
+<div><dt>R² <span data-count="0.97">0.97</span></dt><dd>Heat pump efficiency (COP) model, with a mean error (MAPE) of 3.3%</dd></div>
+<div><dt><span data-count="4">4</span> models</dt><dd>In one platform: efficiency, leaks, compressor health, and energy cost</dd></div>
+<div><dt><span data-count="3">3</span> kinds</dt><dd>Of AI systems evaluated for clients: LLMs, vision-language models, and RL agents</dd></div>
 <div><dt>249 / 1378</dt><dd>National rank after two years of preparatory classes in mathematics and physics</dd></div>
 </dl>
 </section>
@@ -94,14 +107,16 @@
 <!-- DEMO Heat pump platform: to publish it, replace this whole figure with the video block shown in README.md (file: assets/demos/heat-pump-platform.mp4). -->
 <figure class="demo"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="22"/><path d="M20 16l13 8-13 8z"/></svg><figcaption>Heat pump platform demo coming soon</figcaption></figure>
 </div>
+<div class="trace">
 <ul class="layers" aria-label="Parts of the heat pump platform">
-<li><strong>Fleet data</strong><span>Real-time monitoring of CO<sub>2</sub> (R-744) heat pumps</span></li>
-<li class="models"><strong>Four models</strong><ul><li>COP prediction</li><li>Leak detection</li><li>Compressor-health forecasting</li><li>Energy-cost forecasting</li></ul></li>
-<li><strong>Explanation</strong><span>SHAP and Captum</span></li>
-<li><strong>Assistant</strong><span>Hybrid RAG: ChromaDB and BM25 retrieval, LLaMA-3.3-70B on Groq, persistent memory</span></li>
-<li><strong>MLOps</strong><span>MLflow for tracking and model versions, Prefect for pipelines</span></li>
-<li><strong>Delivery</strong><span>JWT authentication, Docker, GitHub Actions CI/CD</span></li>
+<li data-note="Readings from the CO₂ heat pumps arrive in real time."><strong>Fleet data</strong><span>Real-time monitoring of CO<sub>2</sub> (R-744) heat pumps</span></li>
+<li class="models" data-note="Four models turn the readings into predictions about efficiency, leaks, the compressor, and energy cost."><strong>Four models</strong><ul><li>COP prediction</li><li>Leak detection</li><li>Compressor-health forecasting</li><li>Energy-cost forecasting</li></ul></li>
+<li data-note="SHAP and Captum show which inputs drove a prediction."><strong>Explanation</strong><span>SHAP and Captum</span></li>
+<li data-note="BM25 finds exact terms, ChromaDB finds related meaning, and the language model answers from both."><strong>Assistant</strong><span>Hybrid RAG: ChromaDB and BM25 retrieval, LLaMA-3.3-70B on Groq, persistent memory</span></li>
+<li data-note="MLflow records experiments and model versions. Prefect runs the pipelines."><strong>MLOps</strong><span>MLflow for tracking and model versions, Prefect for pipelines</span></li>
+<li data-note="Docker packages the platform, GitHub Actions delivers it, and JWT controls access."><strong>Delivery</strong><span>JWT authentication, Docker, GitHub Actions CI/CD</span></li>
 </ul>
+</div>
 </article>
 </div>
 </section>
@@ -113,7 +128,7 @@
 <thead><tr><th scope="col">Client</th><th scope="col">Systems</th><th scope="col">What I assessed</th><th scope="col">How, and what for</th></tr></thead>
 <tbody>
 <tr><th scope="row">Invisible Technologies<span>Remote, USA, 2026</span></th><td data-l="Systems">LLMs and vision-language models</td><td data-l="What I assessed">Reasoning, instruction-following, and multimodal tasks, with a focus on quality, robustness, and failures</td><td data-l="How, and what for">Structured annotation and benchmarking, to support prompt refinement and model alignment</td></tr>
-<tr><th scope="row">Prometheus<span>Remote, Paris, Nov–Dec 2025</span></th><td data-l="Systems">Reinforcement learning agents</td><td data-l="What I assessed">Reasoning quality, behavioral correctness, and generated code</td><td data-l="How, and what for">Structured reviews and failure analysis, to improve reliability, robustness, and agent performance</td></tr>
+<tr><th scope="row">Stealth-mode startup<span>Remote, Paris, Nov–Dec 2025</span></th><td data-l="Systems">Reinforcement learning agents</td><td data-l="What I assessed">Reasoning quality, behavioral correctness, and generated code</td><td data-l="How, and what for">Structured reviews and failure analysis, to improve reliability, robustness, and agent performance</td></tr>
 </tbody>
 </table>
 </div>
@@ -178,7 +193,7 @@
 </div>
 </section>
 
-<section class="band tint" aria-labelledby="how-h">
+<section class="band tint" id="how" aria-labelledby="how-h">
 <div class="wrap">
 <div class="intro"><h2 id="how-h">How I work across the lifecycle</h2><p>What each stage has looked like in the projects above.</p></div>
 <ol class="loop">
@@ -194,12 +209,12 @@
 <div class="wrap">
 <div class="intro"><h2 id="exp-h">Experience</h2></div>
 <ol class="jobs">
-<li><div class="when"><p>October 2026–Present</p><img class="logo on-dark" src="assets/logos/pluz.png" width="480" height="144" alt="Pluz Technologies logo"></div><div><h3>AI Systems Fellow</h3><p class="where">Pluz Technologies, remote, München. Training.</p><p>Attending training sessions on AI applied to the physical world, led by experienced senior professionals and experts.</p></div></li>
-<li><p class="when">November 2026</p><div><h3>AI prototype</h3><p class="where">Stealth-mode startup, Tunisia. One-month mission.</p><p>Designed a computer vision prototype.</p></div></li>
-<li><div class="when"><p>2026</p><img class="logo" src="assets/logos/tabreed.png" width="334" height="141" alt="Tabreed logo"></div><div><h3>AI monitoring platform for CO<sub>2</sub> heat pumps</h3><p class="where">Tabreed, remote, Canada. Final-year project.</p><p>Designed the full-stack platform, its four models, the MLOps pipeline, and the RAG assistant.</p></div></li>
-<li><div class="when"><p>2026</p><img class="logo" src="assets/logos/invisible-technologies.svg" width="180" height="32" alt="Invisible Technologies logo"></div><div><h3>LLM and VLM evaluation</h3><p class="where">Invisible Technologies, remote, USA. Independent contractor.</p><p>Evaluated reasoning, instruction-following, and multimodal tasks through structured annotation and benchmarking.</p></div></li>
-<li><p class="when">November–December 2025</p><div><h3>RL agent evaluation</h3><p class="where">Prometheus, remote, Paris. Freelance.</p><p>Reviewed agent reasoning, behavior, and generated code, with failure analysis.</p></div></li>
-<li><div class="when"><p>July–August 2025</p><img class="logo" src="assets/logos/talan.svg" width="293" height="70" alt="Talan logo"></div><div><h3>Summer internship</h3><p class="where">Talan Tunisia, Ariana.</p><p>Contributed to the date2deal multi-agent platform: web scraping and API integration.</p></div></li>
+<li><img class="logo fill" src="assets/logos/pluz.png" width="224" height="224" alt="Pluz Technologies logo"><p class="when">October 2026–Present</p><div><h3>AI Systems Fellow</h3><p class="where">Pluz Technologies, remote, München. Training.</p><p>Attending training sessions on AI applied to the physical world, led by experienced senior professionals and experts.</p></div></li>
+<li><img class="logo fill" src="assets/logos/stealth.png" width="200" height="200" alt=""><p class="when">November 2026</p><div><h3>AI prototype</h3><p class="where">Stealth-mode startup, Tunisia. One-month mission.</p><p>Designed a computer vision prototype.</p></div></li>
+<li><img class="logo" src="assets/logos/tabreed.png" width="334" height="141" alt="Tabreed logo"><p class="when">2026</p><div><h3>AI monitoring platform for CO<sub>2</sub> heat pumps</h3><p class="where">Tabreed, remote, Canada. Final-year project.</p><p>Designed the full-stack platform, its four models, the MLOps pipeline, and the RAG assistant.</p></div></li>
+<li><img class="logo" src="assets/logos/invisible-technologies.svg" width="180" height="32" alt="Invisible Technologies logo"><p class="when">2026</p><div><h3>LLM and VLM evaluation</h3><p class="where">Invisible Technologies, remote, USA. Independent contractor.</p><p>Evaluated reasoning, instruction-following, and multimodal tasks through structured annotation and benchmarking.</p></div></li>
+<li><img class="logo fill" src="assets/logos/stealth.png" width="200" height="200" alt=""><p class="when">November–December 2025</p><div><h3>RL agent evaluation</h3><p class="where">Stealth-mode startup, remote, Paris. Freelance.</p><p>Reviewed agent reasoning, behavior, and generated code, with failure analysis.</p></div></li>
+<li><img class="logo" src="assets/logos/talan.svg" width="293" height="70" alt="Talan logo"><p class="when">July–August 2025</p><div><h3>Summer internship</h3><p class="where">Talan Tunisia, Ariana.</p><p>Contributed to the date2deal multi-agent platform: web scraping and API integration.</p></div></li>
 </ol>
 </div>
 </section>
@@ -209,11 +224,11 @@
 <div>
 <h2 id="skills-h">Skills</h2>
 <dl class="skills">
-<div><dt>Evaluation</dt><dd>LLM/VLM evaluation, model benchmarking, prompt evaluation, error analysis, data annotation, human feedback, quality assurance, AI alignment</dd></div>
-<div><dt>Machine learning</dt><dd>Python, PyTorch, TensorFlow, Scikit-learn, XGBoost, deep learning, computer vision, NLP, reinforcement learning, SHAP, Captum</dd></div>
-<div><dt>LLMs and agents</dt><dd>RAG, LangChain, LangGraph, ChromaDB, BM25, A2A protocol</dd></div>
-<div><dt>MLOps and delivery</dt><dd>MLflow, Prefect, Docker, Git, GitHub Actions</dd></div>
-<div><dt>Backend and data</dt><dd>FastAPI, REST APIs, SQL, MongoDB, Pandas, NumPy, web scraping</dd></div>
+<div><dt>Evaluation</dt><dd><ul class="chips"><li>LLM/VLM evaluation</li><li>Model benchmarking</li><li>Prompt evaluation</li><li>Error analysis</li><li>Data annotation</li><li>Human feedback</li><li>Quality assurance</li><li>AI alignment</li></ul></dd></div>
+<div><dt>Machine learning</dt><dd><ul class="chips"><li>Python</li><li>PyTorch</li><li>TensorFlow</li><li>Scikit-learn</li><li>XGBoost</li><li>Deep learning</li><li>Computer vision</li><li>NLP</li><li>Reinforcement learning</li><li>SHAP</li><li>Captum</li></ul></dd></div>
+<div><dt>LLMs and agents</dt><dd><ul class="chips"><li>RAG</li><li>LangChain</li><li>LangGraph</li><li>ChromaDB</li><li>BM25</li><li>A2A protocol</li></ul></dd></div>
+<div><dt>MLOps and delivery</dt><dd><ul class="chips"><li>MLflow</li><li>Prefect</li><li>Docker</li><li>Git</li><li>GitHub Actions</li></ul></dd></div>
+<div><dt>Backend and data</dt><dd><ul class="chips"><li>FastAPI</li><li>REST APIs</li><li>SQL</li><li>MongoDB</li><li>Pandas</li><li>NumPy</li><li>Web scraping</li></ul></dd></div>
 </dl>
 </div>
 <div>
