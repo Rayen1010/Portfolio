@@ -50,6 +50,8 @@ python tools/set_base_url.py https://example.com/
 <video class="demo" controls preload="metadata" src="assets/demos/FILE.mp4" aria-label="PROJECT demo"></video>
 ```
 
+**Changing styles, scripts, or images.** Browsers keep old copies. After editing `site.css` or `site.js`, change the number after `?v=` in both HTML pages. Give a replaced image a new file name.
+
 ## Credits
 
 Typeface: [Archivo](https://github.com/Omnibus-Type/Archivo), by Omnibus-Type, under the SIL Open Font License 1.1 (`assets/fonts/OFL.txt`).
