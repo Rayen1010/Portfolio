@@ -9,12 +9,11 @@ Static HTML, CSS, and a few lines of JavaScript. No build step, no dependencies,
 | Path | What it is |
 |---|---|
 | `index.html` | Home page |
-| `work/` | Case studies |
+| `work/` | Case study |
 | `404.html` | Served by GitHub Pages for missing URLs; self-contained |
 | `assets/site.css` | All styles; colors are the variables at the top |
 | `assets/site.js` | Light and dark theme switch |
 | `assets/fonts/` | Archivo, self-hosted, SIL Open Font License |
-| `tools/generate_network.py` | Generates the synthetic district drawing |
 | `tools/set_base_url.py` | Changes the site's public address |
 
 ## Preview locally
