@@ -44,6 +44,14 @@ python tools/set_base_url.py https://example.com/
 <a class="more" href="https://github.com/Rayen1010/REPOSITORY">Project name on GitHub</a>
 ```
 
+**Publish a demo.** Put the video in `assets/demos/` (MP4, ideally under 20 MB; GitHub refuses files over 100 MB). In `index.html`, find the matching `DEMO` comment and replace the `<figure class="demo">` below it with:
+
+```html
+<video class="demo" controls preload="metadata" src="assets/demos/FILE.mp4" aria-label="PROJECT demo"></video>
+```
+
 ## Credits
 
 Typeface: [Archivo](https://github.com/Omnibus-Type/Archivo), by Omnibus-Type, under the SIL Open Font License 1.1 (`assets/fonts/OFL.txt`).
+
+Company names and logos belong to their owners and only show where I worked or trained.
