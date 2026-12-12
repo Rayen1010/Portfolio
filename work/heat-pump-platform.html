@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CO₂ heat pump platform | Rayen Ben Abdallah</title>
+<meta name="description" content="Case study: a full-stack AI platform that monitors CO₂ heat pump fleets, with four ML models, MLOps, explainability, and a hybrid RAG assistant.">
+<meta name="author" content="Rayen Ben Abdallah">
+<link rel="canonical" href="https://rayen1010.github.io/Portfolio/work/heat-pump-platform.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Rayen Ben Abdallah">
+<meta property="og:title" content="CO₂ heat pump platform | Rayen Ben Abdallah">
+<meta property="og:description" content="Case study: a full-stack AI platform that monitors CO₂ heat pump fleets, with four ML models, MLOps, explainability, and a hybrid RAG assistant.">
+<meta property="og:url" content="https://rayen1010.github.io/Portfolio/work/heat-pump-platform.html">
+<meta property="og:image" content="https://rayen1010.github.io/Portfolio/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Rayen Ben Abdallah, AI Engineer, beside a drawing of a water network">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0a3f47">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="preload" href="../assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/site.css">
+<script>try { const t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t; } catch {}</script>
+<script src="../assets/site.js" defer></script>
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header class="petrol">
+<div class="wrap top">
+<a class="name" href="../index.html">Rayen Ben Abdallah</a>
+<nav aria-label="Main">
+<ul>
+<li><a href="../index.html#work">Work</a></li>
+<li><a href="../index.html#experience">Experience</a></li>
+<li><a href="../index.html#skills">Skills</a></li>
+<li><a href="../index.html#contact">Contact</a></li>
+</ul>
+</nav>
+<button class="theme" type="button" hidden aria-label="Switch color theme"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor"/></svg></button>
+</div>
+</header>
+<main id="main">
+<div class="petrol">
+<div class="wrap study-head">
+<h1>Monitoring and forecasting for CO<sub>2</sub> heat pump fleets</h1>
+<p class="lead">A full-stack AI platform that monitors heat pumps in real time, predicts four things an operator needs to know, and explains its predictions.</p>
+<dl class="facts"><div><dt>For</dt><dd>Tabreed (remote, Canada)</dd></div><div><dt>Context</dt><dd>Final-year engineering project, 2026</dd></div><div><dt>My role</dt><dd>Design and development</dd></div><div><dt>Code</dt><dd>Private codebase</dd></div></dl>
+</div>
+</div>
+<div class="wrap">
+<section class="part"><h2>The problem</h2><div>
+<p>CO<sub>2</sub>, known as R-744 when used as a refrigerant, can run a heat pump. Across a fleet of them, raw readings do not tell an operator what matters. Is each unit still efficient? Is it leaking? Is the compressor wearing out? What will the energy cost?</p>
+<p>The platform answers those questions in one place, next to real-time monitoring of the fleet.</p>
+</div></section>
+<section class="part"><h2>Four questions, four models</h2><div>
+<table>
+<thead><tr><th scope="col">Question</th><th scope="col">Model</th></tr></thead>
+<tbody>
+<tr><th scope="row">How efficient is this unit?</th><td data-l="Model">COP prediction. COP, the coefficient of performance, is heat delivered per unit of electricity used.</td></tr>
+<tr><th scope="row">Is it losing refrigerant?</th><td data-l="Model">Leak detection</td></tr>
+<tr><th scope="row">How is the compressor aging?</th><td data-l="Model">Compressor-health forecasting</td></tr>
+<tr><th scope="row">What will the energy cost?</th><td data-l="Model">Energy-cost forecasting</td></tr>
+</tbody></table>
+</div></section>
+<section class="part"><h2>Architecture</h2><div>
+<ul class="layers" aria-label="Parts of the heat pump platform">
+<li><strong>Fleet data</strong><span>Real-time monitoring of CO<sub>2</sub> (R-744) heat pumps</span></li>
+<li class="models"><strong>Four models</strong><ul><li>COP prediction</li><li>Leak detection</li><li>Compressor-health forecasting</li><li>Energy-cost forecasting</li></ul></li>
+<li><strong>Explanation</strong><span>SHAP and Captum</span></li>
+<li><strong>Assistant</strong><span>Hybrid RAG: ChromaDB and BM25 retrieval, LLaMA-3.3-70B on Groq, persistent memory</span></li>
+<li><strong>MLOps</strong><span>MLflow for tracking and model versions, Prefect for pipelines</span></li>
+<li><strong>Delivery</strong><span>JWT authentication, Docker, GitHub Actions CI/CD</span></li>
+</ul>
+<p>The assistant combines two kinds of retrieval. BM25 matches exact terms, which suits names and codes. Vector search in ChromaDB matches meaning when the wording differs. The language model answers from what they return, and persistent memory keeps context between conversations.</p>
+</div></section>
+<section class="part"><h2>Evaluation</h2><div>
+<dl class="big"><div><dt>R², COP model</dt><dd>0.97</dd></div><div><dt>MAPE, COP model</dt><dd>3.3%</dd></div></dl>
+<p>In plain terms, the model explains 97% of the variation in COP, and its predictions are off by 3.3% on average. For a unit with a COP of 3.00, that is an error of about 0.10.</p>
+<figure class="scale">
+<svg viewBox="0 0 640 92" role="img" aria-label="Scale from a COP of 2 to 4. A narrow band from 2.90 to 3.10 marks the average error around a true value of 3.00.">
+<path class="axis" d="M20 46H620M20 38v16M620 38v16"/><rect class="band-mark" x="290" y="36" width="60" height="20"/><path class="true" d="M320 28v36"/>
+<text x="20" y="84">2.00</text><text x="320" y="84" text-anchor="middle">3.00</text><text x="620" y="84" text-anchor="end">4.00</text><text x="320" y="18" text-anchor="middle">average error, 2.90 to 3.10</text>
+</svg>
+<figcaption class="small muted">Worked example to show the size of the error, not a measurement.</figcaption>
+</figure>
+<p>The other three models were evaluated too. Their scores are not published here.</p>
+</div></section>
+<section class="part"><h2>Keeping it running</h2><div>
+<p>MLflow tracks experiments and versions the models. Prefect orchestrates the ML pipelines, so they run automatically and the same way each time. When a prediction needs a closer look, SHAP and Captum show which inputs drove it.</p>
+</div></section>
+<section class="part"><h2>Result</h2><div>
+<p>A deployed platform that brings together monitoring, four predictive models, explanations, and a RAG assistant, with JWT authentication, Docker, and CI/CD through GitHub Actions.</p>
+</div></section>
+<section class="part"><h2>Stack</h2><div><p class="stack">MLflow, Prefect, SHAP, Captum, ChromaDB, BM25, Groq (LLaMA-3.3-70B), JWT, Docker, GitHub Actions</p></div></section>
+<nav class="next" aria-label="Case studies"><a class="more" href="../index.html#work">All case studies</a><a class="more" href="water-network.html">Next: from an urban plan to a water network</a></nav>
+</div>
+<section class="band petrol contact" id="contact" aria-labelledby="contact-h">
+<div class="wrap">
+<h2 id="contact-h">Hiring, or have a system to build?</h2>
+<p>Send me a message on LinkedIn with the role or the problem. I'm open to full-time, freelance, contract, and part-time work, including remote.</p>
+<!-- To add an email button or a CV download, copy one of these links and change its href. -->
+<div class="actions">
+<a class="button main" href="https://www.linkedin.com/in/rayen-ben-abdallah-5244b5366/">Message me on LinkedIn</a>
+<a class="button" href="https://github.com/Rayen1010">GitHub profile</a>
+</div>
+</div>
+</section>
+</main>
+<footer class="foot">
+<div class="wrap"><span>Rayen Ben Abdallah, AI Engineer, Tunisia</span><a href="#top">Back to top</a></div>
+</footer>
+</body>
+</html>
