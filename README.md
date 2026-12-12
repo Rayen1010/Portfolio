@@ -37,7 +37,7 @@ In the repository settings on GitHub, open Pages and deploy from the `main` bran
 python tools/set_base_url.py https://example.com/
 ```
 
-**Email button or CV download.** In the contact section of each page, copy one of the two links in `<div class="actions">` and change its `href`. A CV can go in `assets/`.
+**CV download.** In the contact section of each page, copy one of the links in `<div class="actions">` and change its `href`. A CV can go in `assets/`.
 
 **Link a project to its repository.** In `index.html`, add this line at the end of the project's `<article>`:
 
