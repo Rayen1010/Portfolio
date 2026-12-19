@@ -182,6 +182,7 @@ video.demo { display: block; width: 100%; height: auto; background: #000; border
 .repos .with-demo { grid-column: 1 / -1; gap: 24px 72px; align-items: start; }
 .repos .with-demo > div { display: grid; gap: 12px; }
 .repos .with-demo .demo { margin-top: 0; }
+.repos .with-demo > .agents { grid-column: 1 / -1; gap: 0; }
 figure.demo svg { transition: transform 0.3s; }
 figure.demo:hover svg { transform: scale(1.12); }
 @media (min-width: 900px) { .repos .with-demo { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } }
