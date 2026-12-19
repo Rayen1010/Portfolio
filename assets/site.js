@@ -244,7 +244,7 @@ if (skills) {
     "date2deal": "Python, LangGraph, A2A protocol, REST APIs, Web scraping",
     "LLM/VLM evaluation": "LLM/VLM evaluation, Model benchmarking, Data annotation, Error analysis, AI alignment",
     "RL agent evaluation": "Reinforcement learning, Error analysis",
-    "Smart retail": "Python, Computer vision, LangChain, SQL",
+    "Water network": "Python, Computer vision",
     "Taxi trips": "Python, XGBoost, MLflow, Prefect, FastAPI, Docker",
     "Research assistant": "Python, RAG, LangChain, LangSmith",
     "Gmail agent": "Python, LangGraph, LangSmith, Docker",
