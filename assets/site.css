@@ -178,7 +178,7 @@ strong { font-weight: 640; }
 .demo { margin: 8px 0 0; }
 figure.demo { box-sizing: border-box; width: 100%; min-height: 170px; display: grid; place-content: center; justify-items: center; gap: 10px; padding: 16px; background: var(--tint); border: 1px solid var(--line); border-radius: 4px; text-align: center; color: var(--muted); }
 figure.demo svg { width: 48px; height: 48px; fill: none; stroke: var(--pipe); stroke-width: 2.5; stroke-linejoin: round; }
-video.demo { display: block; width: 100%; aspect-ratio: 16 / 9; background: #000; border-radius: 4px; }
+video.demo { display: block; width: 100%; height: auto; background: #000; border-radius: 4px; }
 .repos .with-demo { grid-column: 1 / -1; gap: 24px 72px; align-items: start; }
 .repos .with-demo > div { display: grid; gap: 12px; }
 .repos .with-demo .demo { margin-top: 0; }

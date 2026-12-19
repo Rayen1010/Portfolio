@@ -44,10 +44,10 @@ python tools/set_base_url.py https://example.com/
 <a class="more" href="https://github.com/Rayen1010/REPOSITORY">Project name on GitHub</a>
 ```
 
-**Publish a demo.** Put the video in `assets/demos/` (MP4, ideally under 20 MB; GitHub refuses files over 100 MB). In `index.html`, find the matching `DEMO` comment and replace the `<figure class="demo">` below it with:
+**Publish a demo.** Put the video in `assets/demos/` (MP4, ideally under 20 MB; GitHub refuses files over 100 MB). In `index.html`, find the matching `DEMO` comment and replace the `<figure class="demo">` below it with the block below. Set `width` and `height` to the video's size in pixels, so the player keeps its shape:
 
 ```html
-<video class="demo" controls preload="metadata" src="assets/demos/FILE.mp4" aria-label="PROJECT demo"></video>
+<video class="demo" controls preload="metadata" width="WIDTH" height="HEIGHT" src="assets/demos/FILE.mp4" aria-label="PROJECT demo"></video>
 ```
 
 **Changing styles, scripts, or images.** Browsers keep old copies. After editing `site.css` or `site.js`, change the number after `?v=` in both HTML pages. Give a replaced image a new file name.
