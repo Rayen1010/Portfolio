@@ -243,7 +243,7 @@ if (skills) {
     "Heat pump platform": "Python, SHAP, Captum, RAG, ChromaDB, BM25, MLflow, Prefect, Docker, GitHub Actions, CI/CD",
     "date2deal": "Python, LangGraph, A2A protocol, REST APIs, Web scraping",
     "LLM/VLM evaluation": "LLM/VLM evaluation, Model benchmarking, Data annotation, Error analysis, AI alignment",
-    "RL agent evaluation": "Reinforcement learning, Error analysis",
+    "RL agent evaluation": "Error analysis",
     "Water network": "Python, Computer vision",
     "Taxi trips": "Python, XGBoost, MLflow, Prefect, FastAPI, Docker",
     "Research assistant": "Python, RAG, LangChain, LangSmith",
